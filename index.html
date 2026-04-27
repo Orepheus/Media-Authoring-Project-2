@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Authoring Project 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <h2>Turing's Tinder Test</h2>
+            <p>Hello! Your goal is to filter through these profiles and determine if they're human, or an AI. They'll be evolving as you go, so watch out.</p>
+            
+            <div class="instructions">
+                <h3>How to Play</h3>
+                <ul>
+                    <li>Swipe <strong></strong>left</strong> If you think the profile is an <strong>AI</strong>.</li>
+                    <li>Swipe <strong></strong>right</strong> If you think the profile is a <strong>human</strong>.</li>
+                </ul>
+                <p>Use the arrows to either side of the profile to make your choice.</p>
+            </div>
+        </aside>
+
+        <main class="game-area">
+            <div class="swipe-container">
+                <button id="ai-btn" class="arrow-btn left-arrow">&#10094;</button>
+
+                <article class="profile-card">
+                    <div class="image-container">
+                        <img id="profile-img" src="" alt="Profile Image" style="width:100%; height:100%; object-fit:cover; display:none;">
+                        <div id="image-loader" class="image-placeholder"><span>Loading...</span></div>
+                    </div>
+                    <div class="profile-info">
+                        <h1 id="profile-name" class="profile-name"></h1>
+                        <p id="profile-bio" class="profile-bio"></p>
+                    </div>
+                </article>
+
+                <button id="human-btn" class="arrow-btn right-arrow">&#10095;</button>
+            </div>
+            
+            <script src="script.js"></script>
+        </main>
+    </div>
+
+</body>
+</html>

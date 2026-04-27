@@ -1,0 +1,198 @@
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2e2e2e; /* Dark Gray */
+    color: #ffffff; /* Clean White Text */
+    height: 100vh;
+    overflow: hidden;
+}
+
+.app-container {
+    display: grid;
+    grid-template-columns: 300px 1fr; /* Fixed sidebar, flexible game area */
+    height: 100%;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background-color: #3d3d3d; /* Lighter Gray */
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    border-right: 1px solid #4a4a4a;
+}
+
+.sidebar h2 {
+    font-size: 1.8rem;
+    border-bottom: 2px solid #4682b4;
+    padding-bottom: 0.5rem;
+}
+
+.instructions {
+    background-color: rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.instructions h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.instructions ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.instructions li {
+    margin-bottom: 0.8rem;
+}
+
+/* Game Area Styling */
+.game-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.swipe-container {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+
+/* Profile Card Styling */
+.profile-card {
+    background-color: #4682b4; /* Steel Blue */
+    width: 350px;
+    height: 600px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 75%;
+    background-color: #2a2a2a; /* Placeholder for images */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #888;
+}
+
+.profile-info {
+    padding: 1.5rem;
+    flex-grow: 1;
+}
+
+.profile-name {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.profile-bio {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    opacity: 0.9;
+}
+
+/* Navigation Arrows */
+.arrow-btn {
+    background: none;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    font-size: 2.5rem;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.arrow-btn:hover {
+    background-color: #ffffff;
+    color: #2e2e2e;
+    transform: scale(1.1);
+}
+
+.arrow-btn:active {
+    transform: scale(0.95);
+}
+
+
+.left-arrow:hover {
+    border-color: #ff4d4d; /* Red for AI */
+    background-color: #ff4d4d;
+}
+
+.right-arrow:hover {
+    border-color: #4dff88; /* Green for human */
+    background-color: #4dff88;
+}
+
+.results-card {
+    text-align: center;
+    background-color: #3d3d3d; /* Matches sidebar */
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    max-width: 500px;
+}
+
+.final-score {
+    font-size: 1.5rem;
+    margin: 1.5rem 0;
+}
+
+.credits-section {
+    text-align: left;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+}
+
+.credits-section h3 {
+    color: #4682b4; /* Steel Blue */
+    margin-bottom: 0.5rem;
+}
+
+.credits-section ul {
+    list-style: none;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    opacity: 0.8;
+}
+
+.play-again-btn {
+    margin-top: 2rem;
+    padding: 12px 24px;
+    background-color: #4682b4;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.play-again-btn:hover {
+    transform: scale(1.05);
+    background-color: #5a9bd4;
+}
